@@ -43,15 +43,12 @@ int main() {
         int n;
         cin >> n;
 
-        int x,y;
         vector<complex<double>> a(n + 1), b(n + 1);
         for (int i = 0; i <= n; i++) {
-            cin >> x;
-            a[i] = x;
+            cin >> a[i];
         }
         for (int i = 0; i <= n; i++) {
-            cin >> y;
-            b[i] = y;
+            cin >> b[i];
         }
 
         int sz = 1;
